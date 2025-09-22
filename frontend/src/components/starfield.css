@@ -1,0 +1,80 @@
+.starfield {
+  position: relative;
+  overflow: hidden;
+}
+.starfield::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  box-shadow: 865px 970px 0 white, 902px 290px 0 white, 135px 314px 0 white,
+    923px 24px 0 white, 818px 599px 0 white, 939px 215px 0 white,
+    553px 217px 0 white, 732px 1027px 0 white, 759px 376px 0 white,
+    1272px 838px 0 white, 1576px 812px 0 white, 1866px 288px 0 white,
+    1548px 336px 0 white, 620px 312px 0 white, 616px 433px 0 white,
+    1307px 31px 0 white, 1062px 716px 0 white, 329px 254px 0 white,
+    930px 156px 0 white, 1471px 708px 0 white, 627px 501px 0 white,
+    1335px 664px 0 white, 1441px 831px 0 white, 834px 511px 0 white,
+    1486px 318px 0 white, 777px 797px 0 white, 1286px 47px 0 white,
+    1411px 653px 0 white, 1335px 1006px 0 white, 481px 876px 0 white,
+    124px 372px 0 white, 881px 213px 0 white, 127px 163px 0 white,
+    123px 76px 0 white, 1493px 994px 0 white, 952px 94px 0 white,
+    282px 672px 0 white, 313px 31px 0 white, 1331px 987px 0 white,
+    1001px 575px 0 white, 108px 243px 0 white, 244px 362px 0 white,
+    1489px 586px 0 white, 956px 221px 0 white, 1339px 217px 0 white,
+    1786px 464px 0 white, 677px 118px 0 white, 535px 988px 0 white,
+    1365px 114px 0 white, 334px 880px 0 white, 1234px 867px 0 white,
+    1177px 503px 0 white, 302px 999px 0 white, 1641px 869px 0 white,
+    1244px 58px 0 white, 855px 354px 0 white, 1890px 1075px 0 white,
+    430px 520px 0 white, 1394px 744px 0 white, 1773px 6px 0 white,
+    800px 1034px 0 white, 1660px 375px 0 white, 854px 491px 0 white,
+    739px 734px 0 white, 1798px 82px 0 white, 947px 268px 0 white,
+    1046px 284px 0 white, 331px 213px 0 white, 603px 999px 0 white,
+    596px 251px 0 white, 1212px 795px 0 white, 1117px 698px 0 white,
+    1668px 871px 0 white, 851px 827px 0 white, 1030px 802px 0 white,
+    1731px 48px 0 white, 358px 121px 0 white, 830px 527px 0 white,
+    1452px 950px 0 white, 1578px 820px 0 white, 1237px 325px 0 white,
+    1556px 977px 0 white, 463px 229px 0 white, 1689px 246px 0 white,
+    1212px 980px 0 white, 1723px 887px 0 white, 49px 828px 0 white,
+    1506px 685px 0 white, 1680px 127px 0 white, 883px 159px 0 white,
+    36px 945px 0 white, 923px 582px 0 white, 775px 382px 0 white,
+    471px 666px 0 white, 742px 715px 0 white, 1015px 559px 0 white,
+    1472px 557px 0 white, 1415px 35px 0 white, 1829px 655px 0 white,
+    174px 361px 0 white;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.starfield::before {
+  animation: twinkle 5s infinite;
+}
+
+@keyframes starsShooting {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(2000px) translateX(1000px);
+    opacity: 0;
+  }
+}
+
+.starfield::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 1453px 120px 0 white, 1758px 112px 0 white;
+  animation: starsShooting 6s infinite;
+}
