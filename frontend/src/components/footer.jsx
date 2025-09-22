@@ -8,7 +8,6 @@ export const Footer = () => {
             <Code className="w-8 h-8 text-purple-400" />
             <span className="text-xl font-bold">DevAltair</span>
           </div>
-
           <div className="flex space-x-6">
             <a
               href="#"

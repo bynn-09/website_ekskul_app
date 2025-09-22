@@ -42,9 +42,7 @@ export const Navbar = () => {
                 <a
                   href="#"
                   key={item.key}
-                  onClick={(e) =>
-                    handleScrollToSection(e, item.id)
-                  }
+                  onClick={(e) => handleScrollToSection(e, item.id)}
                   className="hover:text-purple-400 transition-colors"
                 >
                   {item.name}
