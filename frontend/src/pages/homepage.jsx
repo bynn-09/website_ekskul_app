@@ -141,19 +141,19 @@ const AppDevClubWebsite = () => {
               <div className="grid md:grid-cols-2 gap-4 text-left">
                 <div className="flex items-center gap-3">
                   <Star className="w-5 h-5 text-yellow-400" />
-                  <span>Weekly coding workshops</span>
+                  <span>Belajar coding setiap minggunya</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Star className="w-5 h-5 text-yellow-400" />
-                  <span>Mentorship from seniors</span>
+                  <span>Mendapat Pengajaran dari senior developer</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Star className="w-5 h-5 text-yellow-400" />
-                  <span>Real project experience</span>
+                  <span>Pengalaman dari projek real</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Star className="w-5 h-5 text-yellow-400" />
-                  <span>Industry connections</span>
+                  <span>Memperluas relasi</span>
                 </div>
               </div>
             </div>
