@@ -1,4 +1,4 @@
-import reactLogo from "../assets/react.svg";
+import reactLogo from "../../assets/react.svg";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 export const Navbar = () => {

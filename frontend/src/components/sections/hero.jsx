@@ -1,7 +1,7 @@
 import { useRef, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { Menu, X, Code, Smartphone, Users, Calendar, Github, Instagram, Mail, ChevronRight, Star, Zap, Target, Lightbulb } from 'lucide-react';
-import './starfield.css';
+import '../starfield.css';
 export const Hero = () => {
   const navigate = useNavigate();
 
